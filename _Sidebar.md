@@ -6,6 +6,6 @@
     - [PTVS Environment Detection](Extensibility-Environments)
     - [Development WebFrameworks](Development-WebFrameworks)
     - [Kinect for Python](PyKinect)
-- Addition resources
+- Additional resources
     - [wfastcgi](https://pypi.python.org/pypi/wfastcgi) (on PyPI)
     - [Video index](Videos); note that some videos are outdated.
