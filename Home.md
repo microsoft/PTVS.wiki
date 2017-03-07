@@ -1,3 +1,7 @@
+# Please visit our updated documentation at [aka.ms/PTVSDocs](https://aka.ms/ptvsdocs)
+
+Our wiki is currently in the process of being migrated. Most content is available at the new site, and changes here will be lost when we replace these pages with redirects.
+
 Getting Started
 ---------------
 [![Getting Started](https://github.com/Microsoft/PTVS/wiki/VideoThumbnails/GettingStarted01Small.png)](http://aka.ms/ptvstutorial)  
