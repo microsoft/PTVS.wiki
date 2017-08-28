@@ -12,6 +12,8 @@ To build PTVS, you will need the latest [Visual Studio 2017 Preview](https://vis
 
 In order to run UI tests, you will also need the latest [VSTestHost](https://github.com/Microsoft/VisualStudio-TestHost/releases). See the instructions there for installation.
 
+Other prerequisites are downloaded and installed by running the `Build\PreBuild.ps1` script. This may be run automatically on first build, in which case you will need to restart the build.
+
 Finally you'll need to disable strong name verification for the built binaries. This can be done by merging the `Python\Prerequisites\EnableSkipVerification.reg` file (or `Python\Prerequisites\EnableSkipVerificationX86.reg`, depending on your system architecture). This will install registry keys which disable strong name verification for the assemblies built by PTVS.
 
 **Note**: it is currently not possible to build an installer because we rely on Microsoft-internal tools. As time allows we will migrate to publicly available VSIX tools.
