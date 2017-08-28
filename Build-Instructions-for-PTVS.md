@@ -58,11 +58,7 @@ at the Visual Studio Command Prompt.
 
 ### Building with Visual Studio
 
-**PythonTools.sln** can be opened and built in Visual Studio using the **Build Solution** command. To debug, ensure that **PythonTools** is selected as the startup project and use F5 to run PTVS inside of the VS Experimental hive. If an error appears rather than a new instance of VS, ensure the **Project|Debug** settings are correct.
-
-![PythonTools in Solution Explorer](Images/SolutionExplorerPythonTools.png)
-
-![PythonTools Debug Settings](Images/DebugSettingsPythonTools.png)
+**PythonTools.sln** can be opened and built in Visual Studio using the **Build Solution** command. To debug, ensure that **Core** is selected as the startup project and use F5 to run PTVS inside of the VS Experimental hive. If an error appears rather than a new instance of VS, ensure the **Project|Debug** settings are correctly starting your `devenv.exe` with arguments `/rootSuffix Exp` (and optionally `/log`).
 
 Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored.
 
