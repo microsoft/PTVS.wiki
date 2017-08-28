@@ -34,8 +34,6 @@ msbuild Python\dirs.proj
 
 in your cloned directory. This will not install PTVS into the VS Experimental hive, create an installer or affect your main VS installation. Building should complete with zero warnings or errors.
 
-![MSBuild](Images/MSBuild1.png)
-
 To build using the Release configuration, which produces optimized code, type:
 
 ```
@@ -43,8 +41,6 @@ msbuild Python\dirs.proj /p:Configuration=Release
 ```
 
 in the cloned directory. As above, this does not create an .msi file or install PTVS into the VS Experimental hive.
-
-![MSBuild](Images/MSBuild2.png)
 
 To build and deploy to the Experimental hive from the command line, add the following properties:
 
@@ -59,8 +55,6 @@ devenv /rootSuffix Exp
 ```
 
 at the Visual Studio Command Prompt.
-
-![DevEnv Exp](Images/RunExperimentalHive.png)
 
 ### Building with Visual Studio
 
