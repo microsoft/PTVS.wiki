@@ -10,7 +10,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 To build PTVS, you will need the latest [Visual Studio 2017 Preview](https://visualstudio.com/vs/preview) Community edition or higher. When you install, select the **Visual Studio extension development** workload (near the bottom) and also the **Visual Studio C++ core features** and **VC++ 2017 v141 toolset** items that will appear on the right-hand side. Installing Python support may interfere with builds, so do not select it.
 
-In order to run UI tests, you will also need the latest [VSTestHost](https://github.com/Microsoft/VisualStudio-TestHost/releases). See the instructions there for installation.
+~~In order to run UI tests, you will also need the latest [VSTestHost](https://github.com/Microsoft/VisualStudio-TestHost/releases). See the instructions there for installation.~~ This is no longer required - our UI test "framework" is now integrated into our build, so it will Just Work(TM).
 
 Other prerequisites are downloaded and installed by running the `Build\PreBuild.ps1` script. This may be run automatically on first build, in which case you will need to restart the build.
 
