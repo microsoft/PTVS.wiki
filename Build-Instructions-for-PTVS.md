@@ -64,6 +64,14 @@ at the Visual Studio Command Prompt.
 
 Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored.
 
+### Running in experimental hive
+
+In order to load Python projects successfully in the experimental hive, you'll need to deploy the .targets file to your Visual Studio install location. The .targets files are referenced from every .pyproj file, so you'll get an error if it can't find them.
+
+The files to copy are located in the `PTVS\Python\Product\BuildTasks\TestTargets` folder, and must be copied to the `<vsinstalldir>\MSBuild\Microsoft\VisualStudio\v15.0\Python Tools` folder.
+
+We have a helper script `Python\Prerequisites\deploy_test_targets.cmd` that may work for you, depending on where you've installed Visual Studio (it tries to guess some locations).
+
 ### Running Automated Tests
 
 PTVS contains a large number of automated tests, including a mix of UI-based tests (which will start another VS, take control of your mouse, etc.) and non-UI tests. Some of the UI-based tests may fail intermittently or interfere with each other, while some tests may make incorrect assumptions about your system configuration (such as the availability of certain versions of Python). It is best to select the tests you need from the **Test Explorer** window and supervise them as they run.
