@@ -64,9 +64,9 @@ at the Visual Studio Command Prompt.
 
 Building in Visual Studio may produce a number of warnings related to potentially incompatible assemblies and missing references. As long as all projects build successfully, these warnings are benign and can be ignored.
 
-### Running in experimental hive
+### Loading projects in experimental hive
 
-In order to load Python projects successfully in the experimental hive, you'll need to deploy the .targets file to your Visual Studio install location. The .targets files are referenced from every .pyproj file, so you'll get an error if it can't find them.
+In order to load Python projects successfully in the experimental hive, you'll need to deploy the .targets files to your Visual Studio install location.
 
 The files to copy are located in the `PTVS\Python\Product\BuildTasks\TestTargets` folder, and must be copied to the `<vsinstalldir>\MSBuild\Microsoft\VisualStudio\v15.0\Python Tools` folder.
 
