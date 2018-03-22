@@ -14,6 +14,7 @@ These log JSON-RPC messages sent between the IDE and other processes. To enable,
 * `ProjectAnalyzer` - messages from the IDE to the out-of-proc analyzer
 * `TestExecutor` - messages from the test executor to the testee
 * `DebugConnection` - messages from the IDE to the debuggee
+* `BufferInfo` - messages from the text buffer (still in PR)
 
 ## AST Analysis log
 
