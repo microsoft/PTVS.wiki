@@ -19,7 +19,7 @@ These log JSON-RPC messages sent between the IDE and other processes. To enable,
 
 These log various messages from within the IDE or a child process. To enable, create a `DWORD` value `1` in `HKCU\Software\Microsoft\PythonTools\Logging`
 
-* `AnalysisTrace` - increases the level of trace messages sent from the analyzer (these appear in the `Analyzer` connection log)
+* `AnalyzerTrace` - increases the level of trace messages sent from the analyzer (these appear in the `Analyzer` connection log)
 * `BufferInfo` - messages from the text buffer to a text file in `%TEMP%`
 
 ## AST Analysis log
