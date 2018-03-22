@@ -14,7 +14,13 @@ These log JSON-RPC messages sent between the IDE and other processes. To enable,
 * `ProjectAnalyzer` - messages from the IDE to the out-of-proc analyzer
 * `TestExecutor` - messages from the test executor to the testee
 * `DebugConnection` - messages from the IDE to the debuggee
-* `BufferInfo` - messages from the text buffer (still in PR)
+
+## Other logs
+
+These log various messages from within the IDE or a child process. To enable, create a `DWORD` value `1` in `HKCU\Software\Microsoft\PythonTools\Logging`
+
+* `AnalysisTrace` - increases the level of trace messages sent from the analyzer (these appear in the `Analyzer` connection log)
+* `BufferInfo` - messages from the text buffer to a text file in `%TEMP%`
 
 ## AST Analysis log
 
