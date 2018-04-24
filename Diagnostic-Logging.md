@@ -1,11 +1,5 @@
 There are a number of places where specialized logging can be enabled. This is primarily for debugging purposes, and enabling these logs will have a performance impact.
 
-## Diagnostic analysis log
-
-This logs the contents of the analysis queue as items are enqueued and processed. The output is CSV and may produce hundreds of megabytes per second.
-
-To enable, set `HKCU\Software\Microsoft\PythonTools\15.0\Analysis\StandardLibrary@LogPath` to the path to write the log to, or if directly invoking `Microsoft.PythonTools.Analyzer.exe` pass the `/diag <path>` option.
-
 ## Connection logs
 
 These log JSON-RPC messages sent between the IDE and other processes. To enable, create a `DWORD` values `1` in `HKCU\Software\Microsoft\PythonTools\ConnectionLog` for one of the below items. The logs will be created in `%TEMP%`.
@@ -14,6 +8,14 @@ These log JSON-RPC messages sent between the IDE and other processes. To enable,
 * `ProjectAnalyzer` - messages from the IDE to the out-of-proc analyzer
 * `TestExecutor` - messages from the test executor to the testee
 * `DebugConnection` - messages from the IDE to the debuggee
+
+## Diagnostic analysis log
+
+This logs the contents of the analysis queue as items are enqueued and processed. The output is CSV and may produce hundreds of megabytes per second.
+
+To enable, set `HKCU\Software\Microsoft\PythonTools\15.0\Analysis\Project@LogPath` to the path to a log file to write into, or if directly invoking `Microsoft.PythonTools.Analyzer.exe` pass the `/diag <filename>` option.
+
+When using legacy completion DB, you can enable diagnostic logging by setting `HKCU\Software\Microsoft\PythonTools\15.0\Analysis\StandardLibrary@LogPath` to a file.
 
 ## Other logs
 
