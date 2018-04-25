@@ -15,6 +15,8 @@ This logs the contents of the analysis queue as items are enqueued and processed
 
 To enable, set `HKCU\Software\Microsoft\PythonTools\15.0\Analysis\Project@LogPath` to the path to a log file to write into, or if directly invoking `Microsoft.PythonTools.Analyzer.exe` pass the `/diag <filename>` option.
 
+**TODO: The above registry key doesn't seem to do anything**
+
 When using legacy completion DB, you can enable diagnostic logging by setting `HKCU\Software\Microsoft\PythonTools\15.0\Analysis\StandardLibrary@LogPath` to a file.
 
 ## Other logs
