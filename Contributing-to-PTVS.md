@@ -23,4 +23,4 @@ Since the PTVS is under the Apache 2.0 license, all contributions will be made u
 
 In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-See our full [Code of Conduct](https://github.com/Microsoft/PTVS/blob/master/CODE_OF_CONDUCT.md) for details.
+See our full [Code of Conduct](https://opensource.microsoft.com/codeofconduct) for details.
