@@ -4,7 +4,7 @@
   - [Build Instructions for PTVS](Build-Instructions-for-PTVS)
 - Development topics
     - [PTVS Environment Detection](Extensibility-Environments)
-    - [PTVS Test Adapter] (Test-Adapter)
+    - [PTVS Test Adapter](Test-Adapter)
     - [Development WebFrameworks](Development-WebFrameworks)
     - [Kinect for Python](PyKinect)
     - [Diagnostic Logging](Diagnostic-Logging)
