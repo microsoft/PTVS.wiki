@@ -8,7 +8,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 ## Prerequisites
 
-To build PTVS, you will need the latest [Visual Studio 2017 Preview](https://visualstudio.com/vs/preview) Community edition or higher. When you install, select the **Visual Studio extension development** workload (near the bottom) and also install the following from the Individual components section:
+To build PTVS, you will need the latest [Visual Studio 2019 Preview](https://visualstudio.com/vs/preview) Community edition or higher. When you install, select the **Visual Studio extension development** workload (near the bottom) and also install the following from the Individual components section:
 * **Visual Studio C++ core features** 
 * **MSVC v142 - VS 2019 C++ x64/x86 build tools (v14.24)** 
 * **Windows 10 SDK** 
