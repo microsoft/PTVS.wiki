@@ -1,7 +1,7 @@
 - [Documentation on docs.microsoft.com](https://aka.ms/ptvsdocs)
 - PTVS Project
   - [Contributing to PTVS](Contributing-to-PTVS)
-  - [Build Instructions for PTVS](Build-Instructions-for-PTVS)
+  - [Build and Debug Instructions for PTVS](Build-and-Debug-Instructions-for-PTVS)
 - Development topics
     - [PTVS Environment Detection](Extensibility-Environments)
     - [PTVS Test Adapter](Test-Adapter)
