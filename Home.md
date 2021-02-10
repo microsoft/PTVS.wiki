@@ -8,7 +8,7 @@ Wiki content
 ------------
 
 - [Contributing to PTVS](Contributing-to-PTVS)
-- [Build Instructions for PTVS](Build-Instructions-for-PTVS)
+- [Build and Debug Instructions for PTVS](Build-and-Debug-Instructions-for-PTVS)
 - [PTVS Environment Detection](Extensibility-Environments)
 - [Development WebFrameworks](Development-WebFrameworks)
 - [Kinect for Python](PyKinect)
