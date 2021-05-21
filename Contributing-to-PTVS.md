@@ -1,4 +1,4 @@
-So, you want to contribute to PTVS?  The very first step you'll need to take is [building PTVS for the first time](Build-Instructions-for-PTVS). There's instructions on what you'll need to install, how to build, how to run and debug from within Visual Studio, and even how to create the installer which we ship with major releases.
+So, you want to contribute to PTVS?  The very first step you'll need to take is [building PTVS for the first time](https://github.com/microsoft/PTVS/wiki/Build-and-Debug-Instructions-for-PTVS). There's instructions on what you'll need to install, how to build, how to run and debug from within Visual Studio, and even how to create the installer which we ship with major releases.
 
 From there you'll need to decide what you want to work on. You might have an immediate idea of a feature you'd like to work on, but if not the issue tracker has hundreds of active [features](https://github.com/Microsoft/PTVS/issues) as well as a number of open issues which you could either work on directly or might inspire your own ideas.
 
