@@ -6,7 +6,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 ## Prerequisites
 
-1. Install [Visual Studio 2019 Preview](https://visualstudio.com/vs/preview) Community edition or higher, with the following workloads selected:
+1. Install [Visual Studio 2022 Preview](https://visualstudio.com/vs/preview) Community edition or higher, with the following workloads selected:
    * .NET desktop development
    * Desktop development with C++
    * Visual Studio extension development
