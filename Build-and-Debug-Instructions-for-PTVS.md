@@ -28,7 +28,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 PTVS is packaged into several VSIX packages that get installed into the Visual Studio Experimental (Exp) Hive when you build.
 
-1. Open `./Python/PythonTools.sln` in Visual Studio and select `CoreProduct\Core` as the Startup Project.
+1. Open `./Python/PythonTools.sln` in Visual Studio and select `Product\Core` as the Startup Project.
 1. Push F5 to build and run
    * This will launch the Exp instance of VS through the debugger, with all the Python extensions installed.
      * This is indicated by `Exp` in the upper right corner of the VS window.
