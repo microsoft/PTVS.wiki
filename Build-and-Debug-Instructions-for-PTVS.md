@@ -54,7 +54,7 @@ Building from the command line does NOT install PTVS into the VS Experimental hi
    
 1. To build AND deploy to the Experimental hive, run the following:
 
-       msbuild Python\dirs.proj /p:DeployExtension=true /p:RegisterOutputPackage=true
+       msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
 
 1. To launch the VS Experimental hive, open the Visual Studio Command Prompt and run the following:
 
