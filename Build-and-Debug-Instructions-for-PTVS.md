@@ -24,6 +24,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 1. Install the azure artifacts credential provider. 
    * To do this, open a powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
+   * If this doesn't work, you can download the ps1 file and run it manually. See https://github.com/microsoft/artifacts-credprovider for more info.
 
 1. Run `./Build/PreBuild.ps1` through powershell
 
