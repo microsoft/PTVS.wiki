@@ -26,6 +26,12 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
    * To do this, open a powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
    * If this doesn't work, you can download the ps1 file and run it manually. See https://github.com/microsoft/artifacts-credprovider for more info.
 
+1. Install nodejs/npm from https://nodejs.org/en/download/
+
+1. Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step.
+   * `npm install -g vsts-npm-auth`
+   * `vsts-npm-auth -config .npmrc -force`
+
 1. Run `./Build/PreBuild.ps1` through powershell
 
 ## Building and debugging with Visual Studio
