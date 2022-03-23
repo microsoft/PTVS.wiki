@@ -66,6 +66,8 @@ Building from the command line does NOT install PTVS into the VS Experimental hi
 
        msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
 
+   * If you get errors when deploying the `Python - C++ project debugging support` extension to the Exp hive, it's probably due to path length issues. Follow the steps at https://www.tenforums.com/tutorials/51704-enable-disable-win32-long-paths-windows-10-a.html#option1 to enable long paths and try again.
+
 1. To launch the VS Experimental hive, open the Visual Studio Command Prompt and run the following:
 
        devenv /rootSuffix Exp
