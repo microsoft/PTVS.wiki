@@ -33,6 +33,9 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
    * `vsts-npm-auth -config .npmrc -force`
 
 1. Run `./Build/PreBuild.ps1` through powershell
+   * If you get `401 unauthorized` errors and you have the azure artifacts credential provider installed, you need to do a one time manual login.
+   * To do this, open `.\Build\PreBuild.ps1` and comment out the "-NonInteractive" argument passed into nuget, around [here](https://github.com/microsoft/PTVS/blob/b56384ae29708917d45e0a47b58df246fa1869f9/Build/PreBuild.ps1#L85)
+   * Then run PreBuild.ps1 again and you'll be prompted to login. This will create a token for you and you can revert the change you made above for future runs.
 
 ## Building and debugging with Visual Studio
 
