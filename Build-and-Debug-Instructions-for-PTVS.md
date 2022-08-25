@@ -6,14 +6,19 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 ## Prerequisites
 
-1. Install [Visual Studio 2022 Preview](https://visualstudio.com/vs/preview) Community edition or higher, with the following workloads selected:
-   * .NET desktop development
-   * Desktop development with C++
-   * Visual Studio extension development
-   * ASP.NET and web development
-     * Only if you intend to build Django
-   * **DO NOT** install the Python workload into the Visual Studio version you are going to be building PTVS with.
-     * You **CAN** install the Python workload into other Visual Studio versions.
+1. Install [Visual Studio 2022 Preview](https://visualstudio.com/vs/preview) Community edition or higher
+   * Install the following workloads:
+     * .NET desktop development
+     * Desktop development with C++
+     * Visual Studio extension development
+     * ASP.NET and web development
+       * Only if you intend to build Django
+     * **DO NOT** install the Python workload into the Visual Studio version you are going to be building PTVS with.
+       * You **CAN** install the Python workload into other Visual Studio versions.
+   * Install the following individual components (see https://aka.ms/Ofhn4c for more info):
+     * MSVC v143 - VS 2022 C++ x64/x86 Spectre-mitigated libs (Latest)
+     * C++ ATL for latest v143 build tools with Spectre Mitigations (x86 & x64)
+     * C++ MFC for latest v143 build tools with Spectre Mitigations (x86 & x64)
 
 1. Run `./Python/Prerequisites/deploy_test_targets.cmd` **as Administrator**
 
