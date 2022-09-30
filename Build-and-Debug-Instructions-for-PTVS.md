@@ -24,23 +24,23 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 1. Right-click on `.\Python\Prerequisites\EnableSkipVerification.reg` (or …X86.reg on 32-bit OS) and click on merge
    * This disables strong name verification for the built binaries.
-   * If you've already run  `\\vspreinstall\preinstall\preinstall.cmd`, you can skip the registry script
+   * If you've already run `\\vspreinstall\preinstall\preinstall.cmd`, you can skip the registry script
    * If you get exception on missing target, either you forgot to run `deploy_test_targets.cmd` or VS install dir in the `deploy_test_targets.cmd` is incorrect. Fix the location and try again.
 
-1. Install the azure artifacts credential provider. 
+1. *MICROSOFT EMPLOYEES ONLY* - Install the azure artifacts credential provider. 
    * To do this, open a powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
    * If this doesn't work, you can download the ps1 file and run it manually. See https://github.com/microsoft/artifacts-credprovider for more info.
 
 1. Install nodejs/npm from https://nodejs.org/en/download/
 
-1. Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step.
+1. *MICROSOFT EMPLOYEES ONLY* - Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step.
    * `npm install -g vsts-npm-auth`
    * `vsts-npm-auth -config .npmrc -force`
 
-1. Run `./Build/PreBuild.ps1` through powershell
-   * If you get `401 unauthorized` errors and you have the azure artifacts credential provider installed, you need to do a one time manual login.
-   * To do this, open `.\Build\PreBuild.ps1` and comment out the "-NonInteractive" argument passed into nuget, around [here](https://github.com/microsoft/PTVS/blob/b56384ae29708917d45e0a47b58df246fa1869f9/Build/PreBuild.ps1#L85)
-   * Then run PreBuild.ps1 again and you'll be prompted to login. This will create a token for you and you can revert the change you made above for future runs.
+1. Restore npm and nuget packages by running `powershell .\Build\PreBuild.ps1`
+   * If you get `401 unauthorized` errors...
+     * If you ARE a Microsoft Employee, you need to authenticate. To do this, run `.\Build\PreBuild.ps1 -interactive`. After you login, a personal access token will be created for you. You won't need to do this again until the token expires. You will get an e-mail about the token, and you can browse to it and extend the expiration date by quite a while.
+     * If you are NOT a Microsoft Employee, this should never happen to you. If it does, please create an issue in the PTVS repo and our team will get it fixed.
 
 ## Building and debugging with Visual Studio
 
