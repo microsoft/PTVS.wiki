@@ -20,9 +20,9 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
      * C++ ATL for latest v143 build tools with Spectre Mitigations (x86 & x64)
      * C++ MFC for latest v143 build tools with Spectre Mitigations (x86 & x64)
 
-1. Run `./Python/Prerequisites/deploy_test_targets.cmd` **as Administrator**
+1. Open a Visual Studio command prompt **as Administrator** and run `.\Python\Prerequisites\deploy_test_targets.cmd`
 
-1. Right-click on `./Python/Prerequisites/EnableSkipVerification.reg` (or …X86.reg on 32-bit OS) and click on merge
+1. Right-click on `.\Python\Prerequisites\EnableSkipVerification.reg` (or …X86.reg on 32-bit OS) and click on merge
    * This disables strong name verification for the built binaries.
    * If you've already run  `\\vspreinstall\preinstall\preinstall.cmd`, you can skip the registry script
    * If you get exception on missing target, either you forgot to run `deploy_test_targets.cmd` or VS install dir in the `deploy_test_targets.cmd` is incorrect. Fix the location and try again.
