@@ -43,6 +43,8 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
      * If you ARE a Microsoft Employee, you need to authenticate. To do this, run `.\Build\PreBuild.ps1 -interactive`. After you login, a personal access token will be created for you. You won't need to do this again until the token expires. You will get an e-mail about the token, and you can browse to it and extend the expiration date by quite a while.
      * If you are NOT a Microsoft Employee, this should never happen to you. If it does, please create an issue in the PTVS repo and our team will get it fixed.
 
+1. Do a first build with msbuild, *not* with Visual Studio.
+
 ## Building and debugging with Visual Studio
 
 PTVS is packaged into several VSIX packages that get installed into the Visual Studio Experimental (Exp) Hive when you build.
