@@ -38,6 +38,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
    * `vsts-npm-auth -config .npmrc -force`
 
 1. Restore npm and nuget packages by running `powershell .\Build\PreBuild.ps1`
+   * If you get an error about not being allowed to run scripts, you may need to change the execution policy on your machine. From a PowerShell run as administrator, you can use `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine` to allow local script execution. Once done you should probably go back to prior restrictions (typically done with `Set-ExecutionPolicy -ExecutionPolicy AllSigned -Scope LocalMachine`).
    * If you get `401 unauthorized` errors...
      * If you ARE a Microsoft Employee, you need to authenticate. To do this, run `.\Build\PreBuild.ps1 -interactive`. After you login, a personal access token will be created for you. You won't need to do this again until the token expires. You will get an e-mail about the token, and you can browse to it and extend the expiration date by quite a while.
      * If you are NOT a Microsoft Employee, this should never happen to you. If it does, please create an issue in the PTVS repo and our team will get it fixed.
