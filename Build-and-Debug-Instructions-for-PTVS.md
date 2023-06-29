@@ -43,7 +43,26 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
      * If you ARE a Microsoft Employee, you need to authenticate. To do this, run `.\Build\PreBuild.ps1 -interactive`. After you login, a personal access token will be created for you. You won't need to do this again until the token expires. You will get an e-mail about the token, and you can browse to it and extend the expiration date by quite a while.
      * If you are NOT a Microsoft Employee, this should never happen to you. If it does, please create an issue in the PTVS repo and our team will get it fixed.
 
-1. Do a first build with msbuild, *not* with Visual Studio.
+1. BUILD WITH MSBUILD BEFORE BUILDING THROUGH VISUAL STUDIO (SEE BELOW)
+
+## Building with MSBuild
+
+Building from the command line does NOT install PTVS into the VS Experimental hive (by default), nor create an installer, nor affect your main VS installation.
+
+1. To build from the command line, run the following from your repo root:
+
+       msbuild Python\dirs.proj
+   
+1. To build AND deploy to the Experimental hive, run the following:
+
+       msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
+
+   * If you get errors when deploying the `Python - C++ project debugging support` extension to the Exp hive, it's probably due to path length issues. Follow the steps at https://www.tenforums.com/tutorials/51704-enable-disable-win32-long-paths-windows-10-a.html#option1 to enable long paths and try again.
+
+1. To launch the VS Experimental hive, open the Visual Studio Command Prompt and run the following:
+
+       devenv /rootSuffix Exp
+
 
 ## Building and debugging with Visual Studio
 
@@ -64,24 +83,6 @@ Core projects are always required to be built, and you will receive build errors
 Projects under the "Product" solution folder are optional and may be unloaded to reduce build time. Once they are built, you should Clean the solution before unloading them. Note that some of the tests require these projects.
 
 Projects under the "Tests" solution folder are also optional, but as we expect tests to be added or fixed for contributions you will likely need to run some of them. We do not require 100% test pass rate to accept a pull request, as there are a number of tests that rely on precise system configuration or are known to be unreliable.
-
-## Building with MSBuild
-
-Building from the command line does NOT install PTVS into the VS Experimental hive (by default), nor create an installer, nor affect your main VS installation.
-
-1. To build from the command line, run the following from your repo root:
-
-       msbuild Python\dirs.proj
-   
-1. To build AND deploy to the Experimental hive, run the following:
-
-       msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
-
-   * If you get errors when deploying the `Python - C++ project debugging support` extension to the Exp hive, it's probably due to path length issues. Follow the steps at https://www.tenforums.com/tutorials/51704-enable-disable-win32-long-paths-windows-10-a.html#option1 to enable long paths and try again.
-
-1. To launch the VS Experimental hive, open the Visual Studio Command Prompt and run the following:
-
-       devenv /rootSuffix Exp
 
 ## Clearing the Exp hive
 
