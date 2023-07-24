@@ -63,6 +63,8 @@ Building from the command line does NOT install PTVS into the VS Experimental hi
 
        devenv /rootSuffix Exp
 
+   * Note, you need to run the build and deploy from the command line step at least once for deployment to work in the IDE.
+
 
 ## Building and debugging with Visual Studio
 
