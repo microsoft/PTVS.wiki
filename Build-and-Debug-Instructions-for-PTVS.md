@@ -50,6 +50,8 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 
 Building from the command line does NOT install PTVS into the VS Experimental hive (by default), nor create an installer, nor affect your main VS installation.
 
+(*The Exp hive is an isolated VS environment which allows you to install things without affecting your main VS install. It exists so you can work in parallel with your main install and you can blow it away if you break something.*)
+
 * Note, you need to run the build and deploy from the command line step at least once for deployment to work in the IDE.
 
 1. To build from the command line, run the following in your VS developer shell from your repo root folder:
