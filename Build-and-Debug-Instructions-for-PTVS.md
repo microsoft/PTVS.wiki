@@ -33,7 +33,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
    * To do this, open a *new* powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
    * If this doesn't work, you can download the ps1 file and run it manually. See https://github.com/microsoft/artifacts-credprovider for more info.
 
-1. *MICROSOFT EMPLOYEES ONLY* - Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step. You will need to run the second command as an administrator, and it needs to be run from the root of the cloned repository. You may need to run `Set-ExecutionPolicy Unrestricted` in your Powershell first; if so, don't forget to set the policy back afterwards (e.g. with ` Set-ExecutionPolicy Restricted`):
+1. *MICROSOFT EMPLOYEES ONLY* - Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step. You will need to run the second command as an administrator, and it needs to be run from the root of the cloned repository. You may need to temporarily change the execution policy for Powershell as described in the next step:
 
    * `npm install -g vsts-npm-auth`
    * `vsts-npm-auth -config .npmrc -force`
