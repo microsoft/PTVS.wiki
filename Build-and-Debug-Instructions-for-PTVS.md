@@ -52,7 +52,7 @@ Building from the command line does NOT install PTVS into the VS Experimental hi
 
 * Note, you need to run the build and deploy from the command line step at least once for deployment to work in the IDE.
 
-1. To build from the command line, run the following from your repo root:
+1. To build from the command line, run the following in your VS developer shell from your repo root folder:
 
        msbuild Python\dirs.proj
    
