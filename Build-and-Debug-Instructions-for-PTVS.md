@@ -30,7 +30,7 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
 1. Install nodejs/npm from https://nodejs.org/en/download/
 
 1. *MICROSOFT EMPLOYEES ONLY* - Install the azure artifacts credential provider. 
-   * To do this, open a powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
+   * To do this, open a *new* powershell prompt and run the following: `iex "& { $(irm https://aka.ms/install-artifacts-credprovider.ps1) } -AddNetfx"`
    * If this doesn't work, you can download the ps1 file and run it manually. See https://github.com/microsoft/artifacts-credprovider for more info.
 
 1. *MICROSOFT EMPLOYEES ONLY* - Install the `vsts-npm-auth` package through npm. This will allow the script to download pylance from the azure artifacts feed as part of the next step. You will need to run the second command as an administrator:
