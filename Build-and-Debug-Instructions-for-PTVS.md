@@ -2,9 +2,15 @@
 
 First, you will require a local copy of our Git repository. It can be cloned from [https://github.com/Microsoft/PTVS.git](https://github.com/Microsoft/PTVS.git). (If you're behind a corporate firewall you may need to enter your proxy settings.)
 
+**Branch Selection:**
+* For **Dev17 (Visual Studio 2022)**: Check out the `release/dev17` branch
+* For **Dev18 (Visual Studio 2026)**: Check out the `main` branch
+
 If you intend to contribute back to PTVS, you should [Create a Fork](https://github.com/Microsoft/PTVS#fork-destination-box) and use the source URL provided there. Pull requests associated with an issue or feature request are the preferred way for making contributions.
 
 ## Prerequisites
+
+### For Dev17 (Visual Studio 2022)
 
 1. Install [Visual Studio 2022 Preview](https://visualstudio.com/vs/preview) Community edition or higher
    * Install the following workloads:
@@ -19,6 +25,24 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
      * MSVC v143 - VS 2022 C++ x64/x86 Spectre-mitigated libs (Latest)
      * C++ ATL for latest v143 build tools with Spectre Mitigations (x86 & x64)
      * C++ MFC for latest v143 build tools with Spectre Mitigations (x86 & x64)
+
+### For Dev18 (Visual Studio 2026)
+
+1. Install [Visual Studio Dev18 Preview](https://aka.ms/vs/18/insiders/vs_Community.exe) Community edition or higher
+   * Install the following workloads:
+     * .NET desktop development
+     * Desktop development with C++
+     * Visual Studio extension development
+     * ASP.NET and web development
+       * Only if you intend to build Django
+     * **DO NOT** install the Python workload into the Visual Studio version you are going to be building PTVS with.
+       * You **CAN** install the Python workload into other Visual Studio versions.
+   * Install the following individual components:
+     * MSVC v145 build tools
+     * C++ ATL for latest v145 build tools with Spectre Mitigations (x86 & x64)
+     * C++ MFC for latest v145 build tools with Spectre Mitigations (x86 & x64)
+
+### Common Prerequisites (Both Dev17 and Dev18)
 
 1. Open a Visual Studio command prompt **as Administrator**, change to the root of where you cloned the PTVS repo, and run `.\Python\Prerequisites\deploy_test_targets.cmd`
 
@@ -58,17 +82,23 @@ Building from the command line does NOT install PTVS into the VS Experimental hi
 
        msbuild Python\dirs.proj
    
-1. To build AND deploy to the Experimental hive, run the following:
+1. To build AND deploy to the Experimental hive, run the following based on your target version:
 
-       msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
+   **For Dev17 (Visual Studio 2022):**
+   ```
+   msbuild Python\dirs.proj /p:VSTarget=17.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
+   ```
+
+   **For Dev18 (Visual Studio 2026):**
+   ```
+   msbuild Python\dirs.proj /p:VSTarget=18.0 /p:DeployExtension=true /p:RegisterOutputPackage=true
+   ```
 
    * If you get errors when deploying the `Python - C++ project debugging support` extension to the Exp hive, it's probably due to path length issues. Follow the steps at https://www.tenforums.com/tutorials/51704-enable-disable-win32-long-paths-windows-10-a.html#option1 to enable long paths and try again.
 
 1. To launch the VS Experimental hive, open the Visual Studio Command Prompt and run the following:
 
        devenv /rootSuffix Exp
-
-
 
 ## Building and debugging with Visual Studio
 
@@ -97,7 +127,8 @@ Sometimes the Exp hive can get corrupted, which leads to all sorts of problems. 
 1. Browse to `%localappdata%\Microsoft\VisualStudio`
    * For example, `C:\Users\<yourUserName>\AppData\Local\Microsoft\VisualStudio`
 1. Look for folders starting with your Visual Studio major version and ending in `Exp`
-   * For example, `16.0_e9fd16d8Exp`
+   * For Dev17: `17.0_xxxxxxxxExp`
+   * For Dev18: `18.0_xxxxxxxxExp`
 1. Delete all of the folders that match what you found from the previous step
 
 ## Running Automated Tests
