@@ -62,6 +62,8 @@ If you intend to contribute back to PTVS, you should [Create a Fork](https://git
    * `npm install -g vsts-npm-auth`
    * `vsts-npm-auth -config .npmrc -force`
 
+**Alternatively `npx vsts-npm-auth -config .npmrc -force`
+
 1. Restore npm and nuget packages by running `powershell .\Build\PreBuild.ps1`
    * If you get an error about not being allowed to run scripts, you may need to change the execution policy on your machine. From a PowerShell run as administrator, you can use `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine` to allow local script execution. Once done you should probably go back to prior restrictions (typically done with `Set-ExecutionPolicy -ExecutionPolicy AllSigned -Scope LocalMachine`).
    * If you get `401 unauthorized` errors...
